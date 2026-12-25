@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<classpath>
-	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
-	<classpathentry kind="src" path="Experiment_6"/>
-	<classpathentry kind="src" path="Experiment_7"/>
-	<classpathentry kind="src" path="Experiment_8"/>
-	<classpathentry excluding="Experiment_6/|Experiment_7/|Experiment_8/" kind="src" path=""/>
-	<classpathentry kind="output" path="bin"/>
-</classpath>

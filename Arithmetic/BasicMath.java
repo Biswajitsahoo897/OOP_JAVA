@@ -8,7 +8,7 @@ public class BasicMath {
     } 
 } 
 
-public interface Arithmetic2 { 
+interface Arithmetic2 {
     double squareRoot(double x); 
     double cube(double x); 
 }

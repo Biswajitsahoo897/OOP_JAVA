@@ -16,6 +16,7 @@ public class InsufficientFund {
             }
         } catch (InsufficientFundsException e) {
             System.out.println("Error: " + e.getMessage());
+            sc.close();
         }
     }
 }
